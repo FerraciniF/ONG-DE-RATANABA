@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./fundo.png">
+  <title>Entre no nosso servidor</title>
+  <style>
+    :root {
+      --card-bg: rgba(20, 21, 24, 0.72);
+      --card-border: rgba(255, 255, 255, 0.14);
+      --text: #ffffff;
+      --muted: #d6d9de;
+      --accent: #5865f2;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-color: #1b1b1b;
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+        url("fundo.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .card {
+      width: 100%;
+      max-width: 420px;
+      padding: 28px 24px 24px;
+      text-align: center;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      letter-spacing: -0.02em;
+    }
+    h1::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 4px;
+      margin: 12px auto 0;
+      border-radius: 4px;
+      background: var(--accent);
+    }
+    p {
+      margin: 14px 0 20px;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.5;
+    }
+    .botao {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 350px;
+      margin: 16px auto 0;
+      padding: 14px 20px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      border-radius: 12px;
+      transition: filter 0.15s, transform 0.15s;
+    }
+    .botao:hover { filter: brightness(1.1); transform: translateY(-1px); }
+    .botao img {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 40%;
+      border: 2px solid rgba(255, 255, 255, 0.85);
+    }
+    iframe {
+      display: block;
+      width: 100%;
+      max-width: 350px;
+      height: 500px;
+      margin: 0 auto;
+      border: 0;
+      border-radius: 12px;
+      background: #2b2d31;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Entre no nosso servidor</h1>
+    <iframe
+      src="https://discord.com/widget?id=1021522221124038717&theme=dark"
+      allowtransparency="true"
+      frameborder="0"
+      sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+      title="Widget do servidor"></iframe>
+    <a class="botao" href="https://discord.gg/tBu2NCCzQ7" target="_blank" rel="noopener">
+      <img src="fundo.png" alt="">
+      <span>Entrar no servidor</span>
+    </a>
+  </main>
+</body>
+</html>
